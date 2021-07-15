@@ -1,7 +1,7 @@
 # iwtools commandline options
 
 ```
-usage: iwtools.py [-h] [--api-key API_KEY] [--api-keyfile API_KEYFILE] [-q] [-r] [-i IP] [-o OUTPUT] [-f FORMAT]
+usage: iwtools.py [-h] [--api-key API_KEY] [--api-keyfile API_KEYFILE] [-r] [-i IP] [-o OUTPUT] [-f FORMAT]
                   TEST_TYPE TEST_TARGET
 ```
 
